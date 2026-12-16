@@ -61,9 +61,9 @@ monthly cost. The CTO (the stakeholder in this scenario) needed to understand ho
 4. The `cost-analyst` agent adds the prices; the risks are marked in red; the one-pager goes to the CTO.
 
 ## What I learned
-- [one thing about directing AI agents in an architecture review]
-- [one thing about guardrails: read-only access and the hook]
-- [one thing about presenting risks and costs to leadership]
+- Agents are fast at discovery, but every conclusion needs evidence before it becomes a decision.
+- A guardrail only counts after you test it: I asked for a change on purpose and watched the hook block it.
+- Leadership needs to know what to fix first, so I put what is already losing money ahead of what might fail.
 
 ## Technologies
 AWS (CloudFormation, CloudFront, S3, API Gateway, Lambda, DynamoDB, EventBridge, CloudWatch, EC2, Price List) ·
