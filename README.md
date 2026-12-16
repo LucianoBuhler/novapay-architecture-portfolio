@@ -71,5 +71,6 @@ Python `diagrams` · draw.io · Claude Code · AI agents · Git/GitHub
 
 ---
 Luciano Buhler · [https://www.linkedin.com/in/luciano-buhler/]
+Visit me on Medium: [https://lucianobuhler.medium.com/one-server-every-payout-depended-on-5b35031d4d73?sharedUserId=lucianobuhler]
 
 Built hands-on during the AI Agents Bootcamp (The Cloud Bootcamp).
